@@ -2,9 +2,8 @@
 
 **Name:** Maryan Mohamed Adam
 
-This project predicts the arXiv category of a research paper from its title and abstract. I compared three
-preprocessing approaches and five models, and selected Linear SVM with Letters Only text by Macro F1 (0.8402).
+ResearchScope AI is an NLP-based machine learning project that predicts the arXiv category of a research paper using its title and abstract. The project compares three text preprocessing approaches and five machine learning models. Based on Macro F1-score, **Linear SVM with the Letters Only preprocessing approach** achieved the best performance, with a Macro F1-score of **0.8402**.
 
-**Repository:** https://github.com/maryan-dev/ResearchScope-AI
+**Repository:** https://github.com/maryan-dev/ResearchScope-AI-
 
-**Documentation:** [Full README](Document/README.md) | [Project paper](Document/project_paper.md)
+**Documentation:** [Full README](Document/README.md) | [Project Paper](Document/project_paper.md)
