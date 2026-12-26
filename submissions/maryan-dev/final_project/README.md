@@ -1,4 +1,4 @@
-# ResearchScope AI: Research Paper Classification with TF-IDF and Linear SVM
+# ResearchScope AI: Research Paper Classification with TF-IDF and Linear SVM .
 
 **Name:** Maryan Mohamed Adam
 
